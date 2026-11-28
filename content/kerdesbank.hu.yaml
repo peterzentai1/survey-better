@@ -9,7 +9,7 @@
 # - A [SZÖGLETES ZÁRÓJELES] részek helyőrzők, élesítés előtt kitöltendők.
 # - A `source` mező csak dokumentáció, a kitöltő nem látja.
 
-version: "0.5.1"
+version: "0.5.2"
 locale: hu
 
 defaults:
@@ -53,7 +53,7 @@ cards:
       A hálózat terheltsége mellett a kiugró esti áramár is közrejátszott. Ön tudta, hogy (habár a megkapott számlán ez nem szerepel), az áramár negyedóránként változik?
 
       Magyarországon augusztus 13-án a napelemek csúcstermelése majdnem 3,5 Pakssal ért fel (normális paksi termeléshez viszonyítva - 6,9 GW / 2 GW).
-      A nálunk telepített napelemkapacitás világi összehasonlításban is rendkívül magasnak számít. Ez lehetőség és felelősség is egyben.
+      A nálunk telepített napelemkapacitás világviszonylatban is rendkívül magasnak számít. Ez lehetőség és felelősség is egyben.
 
       Ez a kérdőív azt vizsgálja, mennyire áll a háztartások lehetőségében akkor használni az áramot, mikor "sok és olcsó", mennyire tudjuk csökkenteni a használatot akkor, amikor az földgáz elégetésével termelt, sokszor Európából importált drága áram - és hogyan maradhat ez igazságos azoknak is, akik kevesebb erre alkalmas eszközzel rendelkeznek.
     effortLabel: "Mennyi ideje van a kitöltésre?"

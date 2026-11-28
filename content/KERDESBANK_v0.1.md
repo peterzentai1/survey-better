@@ -2,6 +2,10 @@
 
 A `kerdesbank.hu.yaml` változásai. A tartalom licence CC BY 4.0 (`content/LICENSE`).
 
+## v0.5.2 változások (2026-11-28)
+
+- **N01:** „világi összehasonlításban is” helyett „világviszonylatban is”, a szerző jóváhagyásával. Kérdésszöveg és skála nem változott, a 0.5.1-es válaszokkal összevonható.
+
 ## v0.5.1 változások (2026-11-25)
 
 - **N02.** A szerző kérésére kikerült az apró betűs rész első bekezdése („A kérdőívet Zentai Péter … készítette … hozzájárulásán alapul.”) és a grafikon alatti „Nagyobb méretben” felirat (a kép koppintásra továbbra is nagyban nyílik). Az adatkezelő megnevezése és a jogalap a részletes tájékoztatóban szerepel, amelyre az N02 hivatkozik.
