@@ -545,7 +545,7 @@ cards:
     lead: *ajanlat
     text: |
       A bojlere nem fix időben fűt, hanem akkor, amikor a hálózatban sok és olcsó az áram, akár napközben is. Mindig marad elég meleg víz, és a víz rendszeresen eléri a fertőtlenítéshez szükséges hőfokot.
-      Ezért havonta 500 Ft jóváírást kap.
+      Ezért havonta 1000 Ft jóváírást kap.
       Elfogadná?
     yesLabel: "Elfogadnám"
     noLabel: "Nem fogadnám el"
@@ -727,7 +727,7 @@ cards:
     lead: *ajanlat
     text: |
       A medence szivattyúja akkor menne, amikor sok és olcsó az áram (pl. délben), és nem az esti csúcsban. Ugyanannyit menne, csak máskor.
-      Ezért havonta 300 Ft jóváírást kap a szezonban.
+      Ezért havonta 1000 Ft jóváírást kap a szezonban.
       Elfogadná?
     yesLabel: "Elfogadnám"
     noLabel: "Nem fogadnám el"

@@ -13,6 +13,11 @@ A szerző kérdésszerkesztős exportja (`kerdes-javitasok_0.5.2_2026-12-06`), s
 - **I08, I09:** „előző nap” → „ma”. **I10, I11:** „állítja” → „szabályozza”.
 - **J03, F03, F05, B01, B02, D04:** átfogalmazás. **F01:** „Évi 2523 kWh-ig” → „A rezsicsökkentett keretig”, és kimaradt a 12 hónapos visszalépési feltétel.
 - **T02:** új opció „Van, de nem használjuk” (szerzői jegyzet).
+- **M_BO_1** (villanybojler): havi jóváírás 500 → **1000 Ft**. **M_SZ_1** (medence): havi jóváírás 300 → **1000 Ft** a szezonban (a szerző döntése, 2026-12-07). A többi forintösszeg változatlan.
+
+**Az összegek értelmezése:** a 8 DSR-kártya összege nem a mai hazai piaci érték. A kártyák fix összeget kínálnak igen/nem formában, és az összeg olyan magas, hogy az igenek aránya ne a padlón legyen (az igen/nem akkor választ szét legjobban, ha az igenek aránya közel 50%). A kártyák igenaránya ezért egymással közvetlenül nem összevethető: az összeg és a becsült érték aránya kártyánként eltér (az ügynökök becslése szerint a hőszivattyú és az elektromos fűtés összege több mint tízszerese a nagykereskedelmi árkülönbségből számolt értéknek, a bojleré és a medencéé jóval kisebb). Az igenarány hipotetikus, és nem tekinthető piaci részvételi becslésnek. A dolgozatban „X Ft mellett a válaszadók Y%-a” formában közlendő. Az ügynökök értékbecslése alsó korlát: a kiegyenlítő szabályozási piacot, a kapacitásértéket és a halasztható hálózatfejlesztést nem tartalmazza.
+
+**Összevonhatóság:** a **M_BO_1** és az **M_SZ_1** ajánlata 0.5.3-tól más összeget tartalmaz, ezért a 0.5.1–0.5.2-es válaszokkal nem vonható össze.
 
 **Összevonhatóság a 0.5.2-vel:** az **F01** ajánlat tartalma változott (nincs visszalépési korlát), ezért nem vonható össze. Az **I03** és a **J03** jelentése kissé eltér: összevonás csak érzékenységvizsgálattal. Az I01–I07 elé új bevezető kártya került, és az N01 keretezése is változott: a sorrendhatás miatt a bankverziót kontrollváltozóként érdemes kezelni. A **T02** új opciója miatt a „vezérelt” és „nem” arányai nem összevethetők. A többi változás nyelvi.
 
