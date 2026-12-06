@@ -1,5 +1,9 @@
 # Kártyaséma változásai
 
+## v0.5.3
+
+- `info` kártya: opcionális `effortNote`. A hosszválasztó alatt félkövér sorként jelenik meg (csak ott, ahol a hosszválasztó látszik). Adatot nem gyűjt.
+
 ## v0.5.0
 
 - `single` kártya: `layout: tiles` (piktogramos csempék, az opciók `icon` mezőjével) és `layout: count` (rendezett számok; a koppintós vagy húzós felület a kitöltő A/B csoportját követi, ha `scaleInput: ab_test`).

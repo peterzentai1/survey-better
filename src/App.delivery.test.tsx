@@ -63,7 +63,7 @@ describe("footer links", () => {
   it("show on the opening card and hide once answering starts", async () => {
     const { user } = renderApp({ content });
     expect(screen.getByRole("link", { name: "Adatkezelési tájékoztató" })).toBeTruthy();
-    await user.click(screen.getByRole("button", { name: /^Mehet/ }));
+    await user.click(screen.getByRole("button", { name: /^Tovább/ }));
     expect(screen.queryByRole("link", { name: "Forráskód (AGPL-3.0)" })).toBeNull();
     await user.click(screen.getByRole("button", { name: "Vissza" }));
     expect(await screen.findByRole("link", { name: "Forráskód (AGPL-3.0)" })).toBeTruthy();

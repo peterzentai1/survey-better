@@ -2,6 +2,20 @@
 
 A `kerdesbank.hu.yaml` változásai. A tartalom licence CC BY 4.0 (`content/LICENSE`).
 
+## v0.5.3 változások (2026-12-06)
+
+A szerző kérdésszerkesztős exportja (`kerdes-javitasok_0.5.2_2026-12-06`), szó szerint beírva: 29 mező 22 különböző szövege (a közös `indok_lead` és `homerseklet` a horgonynál).
+
+- **N01:** új cím és szöveg, a gomb „Tovább”. A hosszválasztó alatt új félkövér sor (`effortNote`): „Hozzájárulok egy igazságos rendszer kialakításához: átgondolt válaszokat adok.” (a korábbi gombszöveg helyett, a szerző jegyzete szerint).
+- **N02:** szöveg, részvételi és technikai-adat jelölő szövege.
+- **I00 (új):** bevezető info kártya az I01 elé, a szerző jegyzetének szövegével. Cím („Elképzelt helyzetek”) és gomb szerkesztői kiegészítés.
+- **I01–I07:** közös lead „használni” → „használnia”. **I02** (és mórahalmi változata) „megtenném, ha …”, **I03** „emiatt … a következő villanyszámlája”, **I05** „egy átlátható(,) … alapba”.
+- **I08, I09:** „előző nap” → „ma”. **I10, I11:** „állítja” → „szabályozza”.
+- **J03, F03, F05, B01, B02, D04:** átfogalmazás. **F01:** „Évi 2523 kWh-ig” → „A rezsicsökkentett keretig”, és kimaradt a 12 hónapos visszalépési feltétel.
+- **T02:** új opció „Van, de nem használjuk” (szerzői jegyzet).
+
+**Összevonhatóság a 0.5.2-vel:** az **F01** ajánlat tartalma változott (nincs visszalépési korlát), ezért nem vonható össze. Az **I03** és a **J03** jelentése kissé eltér: összevonás csak érzékenységvizsgálattal. Az I01–I07 elé új bevezető kártya került, és az N01 keretezése is változott: a sorrendhatás miatt a bankverziót kontrollváltozóként érdemes kezelni. A **T02** új opciója miatt a „vezérelt” és „nem” arányai nem összevethetők. A többi változás nyelvi.
+
 ## v0.5.2 változások (2026-11-28)
 
 - **N01:** „világi összehasonlításban is” helyett „világviszonylatban is”, a szerző jóváhagyásával. Kérdésszöveg és skála nem változott, a 0.5.1-es válaszokkal összevonható.

@@ -68,6 +68,7 @@ export function InfoCard({ card }: { card: Of<"info"> }) {
               </button>
             ))}
           </div>
+          {card.effortNote && <p className="mt-5 font-semibold">{card.effortNote}</p>}
         </div>
       )}
       <button type="button" className="btn btn-primary mt-5 w-full" onClick={api.next}>

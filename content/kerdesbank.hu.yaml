@@ -9,7 +9,7 @@
 # - A [SZÖGLETES ZÁRÓJELES] részek helyőrzők, élesítés előtt kitöltendők.
 # - A `source` mező csak dokumentáció, a kitöltő nem látja.
 
-version: "0.5.2"
+version: "0.5.3"
 locale: hu
 
 defaults:
@@ -48,16 +48,17 @@ cards:
   - id: N01
     block: nyitas
     type: info
-    title: "Miért kérte a magyar kormány augusztusban a klímák esti kikapcsolását?"
+    title: "2026 augusztusában a magyar kormány először kérte az állampolgároktól, hogy próbálják visszafogni áramfogyasztásukat."
     text: |
-      A hálózat terheltsége mellett a kiugró esti áramár is közrejátszott. Ön tudta, hogy (habár a megkapott számlán ez nem szerepel), az áramár negyedóránként változik?
+      A hálózat terheltsége mellett a kiugró esti áramár is közrejátszott ebben. Ön tudta, hogy (habár a számlaértesítőn ez nem szerepel), az áramár negyedóránként változik?
 
-      Magyarországon augusztus 13-án a napelemek csúcstermelése majdnem 3,5 Pakssal ért fel (normális paksi termeléshez viszonyítva - 6,9 GW / 2 GW).
-      A nálunk telepített napelemkapacitás világviszonylatban is rendkívül magasnak számít. Ez lehetőség és felelősség is egyben.
+      Magyarországon 2026. augusztus 13-án a napelemeink csúcstermelése majdnem 3,5 Pakssal ért fel (normális paksi termeléshez viszonyítva - 6,9 GW / 2 GW).
+      Ez a telepített napelemkapacitás világviszonylatban is rendkívül magasnak számít, mely lehetőség és felelősség is egyben.
 
-      Ez a kérdőív azt vizsgálja, mennyire áll a háztartások lehetőségében akkor használni az áramot, mikor "sok és olcsó", mennyire tudjuk csökkenteni a használatot akkor, amikor az földgáz elégetésével termelt, sokszor Európából importált drága áram - és hogyan maradhat ez igazságos azoknak is, akik kevesebb erre alkalmas eszközzel rendelkeznek.
+      Ez a kérdőív azt vizsgálja, hogy a magyar háztartások milyen mértékben képesek és hajlandóak akkor használni az áramot, mikor az "bőséges és olcsó", és mennyire tudjuk csökkenteni a használatot abban az idősávban, amikor az áram drága, hiszen a szolgáltató földgáz elégetésével termeli, gyakran Európa más országaiban. Végül, hogyan maradhat ez a konstrukció igazságos azoknak is, akik kevesebb elektromos eszközzel rendelkeznek.
     effortLabel: "Mennyi ideje van a kitöltésre?"
-    cta: "Mehet! \nVállalom, hogy jól átgondolom a válaszokat."
+    effortNote: "Hozzájárulok egy igazságos rendszer kialakításához: átgondolt válaszokat adok."
+    cta: "Tovább"
     source: "Saját. A 0.2.1 nyitószöveg a kitöltő 2026-11-24-i szerkesztése. Ellenőrizendő: a kormányzati kérés oka, a 2026-08-13-i 6,9 GW-os PV-csúcs (MAVIR), a negyedórás ár (HUPX) forrása."
 
   - id: N02
@@ -67,18 +68,18 @@ cards:
     text: |
       Zentai Péter mórahalmi lakos és a Szegedi Tudományegyetem hallgatója vagyok.
 
-      Szakdolgozatom célja, hogy a növekvő energiaárakat hatékonyabb energiafelhasználással ellensúlyozva megtarthassuk a megfizethető rezsiszámlákat.
+      Szakdolgozatom célja, hogy megoldásokat keressek arra, hogy a növekvő energiaárakat hatékonyabb energiafelhasználással ellensúlyozva hosszú távon is megtarthassuk a megfizethető rezsiszámlákat.
 
-      Nincs jó vagy rossz válasz. Választhatja a „Nem tudom / kihagyom” gombot: ez is hasznos információ. A végén visszanézheti és pótolhatja a kihagyott kérdéseket, és kiemelheti a legfontosabbat is!
+      Nincs jó vagy rossz válasz. Választhatja a „Nem tudom / kihagyom” gombot: ez is hasznos információ. A kérdőív végén visszanézheti és pótolhatja a kihagyott kérdéseket, és kiemelheti az Ön számára legfontosabb pontokat!
     details: |
       Nem kérek nevet, címet vagy elérhetőséget. A válaszokat 2027. december 1-ig őrzöm egy európai (frankfurti) szerveren, majd törlöm. Az eredményeket csak összesítve közlöm, olyan bontásban, amelyből senki sem azonosítható. Bármelyik kérdést kihagyhatja, és bármikor abbahagyhatja: csak a befejezett kitöltés kerül a szerverre. A végén kap egy kitöltési azonosítót. Ha ezt elküldi nekem, kérésére törlöm a kitöltését, vagy másolatot küldök róla.
 
       A kérdőív 18 éven felülieknek szól. Kérdés esetén: peterzentai1@gmail.com
-    participationLabel: "Elolvastam a tájékoztatót, elmúltam 18 éves, és részt veszek a kérdőívben."
+    participationLabel: "Kijelentem, hogy elolvastam a tájékoztatót, elmúltam 18 éves, és önkéntesen veszek részt a kérdőívben."
     figure:
       src: /kepek/havi-atlagar-2015-2026.jpg
       alt: "Vonaldiagram: a havi átlagos nagykereskedelmi áramár Magyarországon 2015 és 2026 között, forint per kilowattóra. 2021-ig 10–25 Ft körül mozog, 2022 augusztusában 199 Ft-tal tetőzik, 2023 óta 25–65 Ft között ingadozik; 2026 szeptemberében 65 Ft."
-    paradataLabel: "Hozzájárulok, hogy a kitöltés technikai adatai (pl. kártyánként eltöltött idő, koppintás, húzás vagy billentyű) is a szerverre kerüljenek. Ez segít a kérdőív javításában; nélküle is kitölthető."
+    paradataLabel: "Hozzájárulok, hogy a kitöltés technikai adatai (pl. a kérdésenként eltöltött válaszidő, koppintás, húzás vagy billentyű) is a szerverre kerüljenek. Ez segít a kérdőív technikai javításában; de nélküle is kitölthető."
     source: "Saját. 0.3.0: a végleges rövid tájékoztató (platform-terv/2026-11-24_adatkezelesi-tajekoztato.md, A rész), intézményi megnevezés nélkül: az adatkezelő Zentai Péter magánszemélyként (D1). A teljes tájékoztató: public/adatkezeles.html."
 
   # ════════════════════════════════════════════════════════════════════════
@@ -280,7 +281,8 @@ cards:
     options:
       - { value: vezerelt,  label: "Igen, vezérelt (éjszakai) áramköröm van", icon: ora }
       - { value: h_tarifa,  label: "Igen, H tarifám van (hőszivattyúhoz)",    icon: hoszivattyu }
-      - { value: nem,       label: "Nem",                                    icon: nincs }
+      - { value: van_nem_hasznaljuk, label: "Van, de nem használjuk",        icon: egyeb }
+      - { value: nem,     label: "Nem",                                    icon: nincs }
       - { value: nem_tudom, label: "Nem tudom",                              icon: nemtudom }
     exclusive: [nem, nem_tudom]
     skip: false
@@ -315,12 +317,21 @@ cards:
   # ════════════════════════════════════════════════════════════════════════
   # 4. INDOKMAG: rögzített cselekvés, csak az indok változik (véletlen sorrend)
   # ════════════════════════════════════════════════════════════════════════
+  # 0.5.3: bevezető kártya a helyzetkártyák elé (a szerző jegyzete, szó szerint).
+  - id: I00
+    block: indokok
+    type: info
+    title: "Elképzelt helyzetek"
+    text: "A következőkben az áramszolgáltató mobilos appján, TV-híradóban vagy weboldalon látható áramár információ alapján egy konkrét szituációkat vázolok fel, melyekben fogyasztóként döntést kell /lehet hoznia.:"
+    cta: "Tovább"
+    source: "0.5.3: a szerző szerkesztői jegyzete (I01 elé). A cím és a gomb felirata szerkesztői kiegészítés, a szerző jóváhagyására vár."
+
   - id: I01
     block: indokok
     type: scale6
     randomizeGroup: indokmag
     leadStyle: scenario
-    lead: &indok_lead "Képzelje el, hogy ma jelzést kap, hogy holnap este 17 és 19 óra között jó lenne kevesebb áramot használni. Egy halasztható dolgot (pl. mosást, mosogatást) egy-két órával későbbre tenne…"
+    lead: &indok_lead "Képzelje el, hogy ma jelzést kap, hogy holnap este 17 és 19 óra között jó lenne kevesebb áramot használnia. Egy halasztható dolgot (pl. mosást, mosogatást) egy-két órával későbbre tenne…"
     text: "…ha ezzel segítene elkerülni, hogy az országban átmenetileg ne legyen elég áram."
     scale: &valoszinu
       left: "Biztosan nem"
@@ -334,10 +345,10 @@ cards:
     randomizeGroup: indokmag
     leadStyle: scenario
     lead: *indok_lead
-    text: "…ha ezzel csökkenne annak a kockázata, hogy a helyi áramhálózat túlterhelődik, és kimarad az áram."
+    text: "megtenném, ha ezzel csökkenne annak a kockázata, hogy a helyi áramhálózat túlterhelődik, és kimarad az áram."
     textVariants:
       - when: { answer: A01B, in: [morahalom, morahalom_kulterulet] }
-        text: "…ha ezzel csökkenne annak a kockázata, hogy a mórahalmi áramhálózat túlterhelődik, és kimarad az áram."
+        text: "megtenném, ha ezzel csökkenne annak a kockázata, hogy a mórahalmi áramhálózat túlterhelődik, és kimarad az áram."
     scale: *valoszinu
     source: "Aug-mag #2"
 
@@ -347,7 +358,7 @@ cards:
     randomizeGroup: indokmag
     leadStyle: scenario
     lead: *indok_lead
-    text: "…ha ettől közvetlenül alacsonyabb lenne a villanyszámlája."
+    text: "…ha emiatt alacsonyabb lenne a következő villanyszámlája."
     scale: *valoszinu
     source: "Aug-mag #4"
 
@@ -367,10 +378,10 @@ cards:
     randomizeGroup: indokmag
     leadStyle: scenario
     lead: *indok_lead
-    text: "…ha az ebből származó megtakarítás egy előre rögzített része átlátható helyi közösségi alapba kerülne."
+    text: "…ha az ebből származó megtakarítás egy előre rögzített része egy átlátható, helyi közösségi alapba kerülne."
     textVariants:
       - when: { answer: A01B, in: [morahalom, morahalom_kulterulet] }
-        text: "…ha az ebből származó megtakarítás egy előre rögzített része átlátható mórahalmi közösségi alapba kerülne."
+        text: "…ha az ebből származó megtakarítás egy előre rögzített része egy átlátható mórahalmi közösségi alapba kerülne."
     scale: *valoszinu
     source: "Aug-mag #10 (H4)"
 
@@ -400,7 +411,7 @@ cards:
     effort: 2
     type: scale6
     leadStyle: scenario
-    lead: "Most egy másik helyzet: előző nap jelzést kap, hogy holnap délben sok lesz a napenergia, és bőséges, olcsó lesz az áram."
+    lead: "Most egy másik helyzet: ma jelzést kap, hogy holnap délben sok lesz a napenergia, és bőséges, olcsó lesz az áram."
     text: "Mennyire valószínű, hogy egy halasztható dolgot (pl. mosást, mosogatást) délre hozna előre?"
     scale: *valoszinu
     source: "Aug-mag #9 iránya javítva (előrehozás); kritika L114–119"
@@ -412,7 +423,7 @@ cards:
     type: yesno
     lead: "Elképzelt ajánlat (a számok csak példák):"
     text: |
-      Előző nap értesítést kap (mobil appban, SMS-ben vagy emailben): holnap este 17 és 19 óra között, ha teheti, használjon kevesebb áramot, vagy tegye későbbre, amit tud. Önkéntes, nincs büntetés.
+      Ma értesítést kap (mobil appban, SMS-ben vagy emailben): holnap este 17 és 19 óra között, ha teheti, használjon kevesebb áramot, vagy tegye későbbre, amit tud. Önkéntes, nincs büntetés.
       Évente legfeljebb 10 ilyen nap lenne, és minden teljesített alkalom után 500 Ft jóváírást kap.
       Részt venne benne?
     yesLabel: "Részt vennék"
@@ -423,7 +434,7 @@ cards:
     block: indokok
     type: scale6
     leadStyle: scenario
-    lead: &homerseklet "Tételezzük fel, hogy Ön állítja a fűtést. Egy téli napon arra kérik, hogy az esti csúcsidőben két órára egy fokkal vegye lejjebb a lakás beállított hőmérsékletét."
+    lead: &homerseklet "Tételezzük fel, hogy Ön szabályozza a fűtést. Egy téli napon arra kérik, hogy az esti csúcsidőben két órára egy fokkal vegye lejjebb a lakás beállított hőmérsékletét."
     text: "Mennyire érezné kellemetlennek, ha teljesítené ezt a kérést?"
     scale:
       left: "Egyáltalán nem kellemetlen"
@@ -819,7 +830,7 @@ cards:
     effort: 2
     type: scale6
     showIf: { not: { owns: napelem } }
-    text: "Érdekelné egy közösségi napelempark vagy közös akkumulátor részesedése, amelynek a haszna a saját villanyszámláján jelenne meg?"
+    text: "Érdekelné egy, a résztvevők áramszámláját csökkentő közösségi napelempark vagy közös akkumulátor részesedés?"
     scale:
       left: "Egyáltalán nem érdekelne"
       right: "Nagyon érdekelne"
@@ -834,8 +845,8 @@ cards:
     type: yesno
     lead: "Valós tarifa: az MVM-nél 2027-től alkalmazható „D árszabás”."
     text: |
-      Évi 2523 kWh-ig (naponta kb. 6,9 kWh) az áram ára ugyanaz, mint most. Az e fölötti fogyasztás ára negyedóránként változik a nagykereskedelmi árak és az euró árfolyama szerint: van, amikor olcsóbb, és van, amikor drágább a mostaninál.
-      Okosmérő kell hozzá, és önkéntes. Aki 12 hónapon belül visszalép, ugyanott 12 hónapig nem választhatja újra.
+      A rezsicsökkentett keretig (naponta kb. 6,9 kWh) az áram ára ugyanaz, mint most. Az e fölötti fogyasztás ára negyedóránként változik a nagykereskedelmi árak és az euró árfolyama szerint: van, amikor olcsóbb, és van, amikor drágább a mostaninál.
+      Okosmérő kell hozzá, és önkéntes.
       Választaná?
     help: "Csak a normál mérőre vonatkozik, a vezérelt (pl. „éjszakai”) áramkörre nem. Szaldós napelemmel, előrefizetős mérővel vagy lejárt tartozással jelenleg nem választható."
     yesLabel: "Választanám"
@@ -862,7 +873,7 @@ cards:
   - id: F03
     block: meltanyossag
     type: scale6
-    text: "Akinek nincs időzíthető eszköze vagy lehetősége, annak az új tarifák és programok miatt nem szabadna többet fizetnie az áramért."
+    text: "Akinek nincs időzíthető eszköze vagy lehetősége alkalmazkodni, annak az új tarifák és programok miatt nem szabadna többet fizetnie, mint eddig."
     scale: &egyetert
       left: "Egyáltalán nem ért egyet"
       right: "Teljesen egyetért"
@@ -882,7 +893,7 @@ cards:
     block: meltanyossag
     effort: 2
     type: scale6
-    text: "Fontos, hogy az ilyen programokhoz okostelefon nélkül, például telefonon vagy levélben is csatlakozni lehessen."
+    text: "Fontos, hogy az ilyen programokhoz okostelefon nélkül, például SMS vagy levél értesítéssel is csatlakozni lehessen."
     scale: *egyetert
     source: "Dimenziótábla: méltányosság és hozzáférés (nem digitális csatorna)"
 
@@ -892,7 +903,7 @@ cards:
   - id: B01
     block: bizalom
     type: multi_tiles
-    text: "Kire bízná, hogy az Ön által megadott határokon belül időzítse valamelyik eszközét? Bármennyit jelölhet."
+    text: "Milyen szervezetre bízná az eszközei időzítését/irányítását (az előre meghatározott kereteken belül)? Bármennyit jelölhet."
     options:
       - { value: eloszto,      label: "A helyi áramhálózat üzemeltetőjére", icon: villam }
       - { value: kereskedo,    label: "Az áramszolgáltatóra (kereskedőre)", icon: penz }
@@ -908,7 +919,7 @@ cards:
   - id: B02
     block: bizalom
     type: scale6
-    text: "Mennyire fontos Önnek, hogy egy automatikus időzítést bármikor, egy gombnyomással felülbírálhasson?"
+    text: "Mennyire fontos Önnek, hogy az automatikus időzítést bármikor, egy gombnyomással felülbírálhassa?"
     scale:
       left: "Egyáltalán nem fontos"
       right: "Nagyon fontos"
@@ -974,7 +985,7 @@ cards:
   - id: D04
     block: demografia
     type: single
-    text: "Hogyan jönnek ki a háztartás jövedelméből?"
+    text: "Hogyan élnek meg a háztartás jövedelméből?"
     options:
       - { value: kenyelmesen, label: "Kényelmesen élnek belőle" }
       - { value: beosztassal, label: "Beosztással kijönnek" }
