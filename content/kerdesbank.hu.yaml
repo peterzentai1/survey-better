@@ -9,7 +9,7 @@
 # - A [SZÖGLETES ZÁRÓJELES] részek helyőrzők, élesítés előtt kitöltendők.
 # - A `source` mező csak dokumentáció, a kitöltő nem látja.
 
-version: "0.5.3"
+version: "0.5.4"
 locale: hu
 
 defaults:
@@ -48,7 +48,7 @@ cards:
   - id: N01
     block: nyitas
     type: info
-    title: "2026 augusztusában a magyar kormány először kérte az állampolgároktól, hogy próbálják visszafogni áramfogyasztásukat."
+    title: "2026 júniusában a magyar kormány először kérte az állampolgároktól, hogy próbálják visszafogni áramfogyasztásukat."
     text: |
       A hálózat terheltsége mellett a kiugró esti áramár is közrejátszott ebben. Ön tudta, hogy (habár a számlaértesítőn ez nem szerepel), az áramár negyedóránként változik?
 
@@ -59,7 +59,7 @@ cards:
     effortLabel: "Mennyi ideje van a kitöltésre?"
     effortNote: "Hozzájárulok egy igazságos rendszer kialakításához: átgondolt válaszokat adok."
     cta: "Tovább"
-    source: "Saját. A 0.2.1 nyitószöveg a kitöltő 2026-11-24-i szerkesztése. Ellenőrizendő: a kormányzati kérés oka, a 2026-08-13-i 6,9 GW-os PV-csúcs (MAVIR), a negyedórás ár (HUPX) forrása."
+    source: "Saját. A 0.2.1 nyitószöveg a kitöltő 2026-11-24-i szerkesztése. Ellenőrizendő: a kormányzati kérés oka, a 2026-08-13-i 6,9 GW-os PV-csúcs (MAVIR), a negyedórás ár (HUPX) forrása. 0.5.4: a címben augusztus → június (a szerző döntése; Telex, 2026-06-26: a gazdasági és energetikai miniszter kérése). Az „először” szó külön nincs ellenőrizve."
 
   - id: N02
     block: nyitas
