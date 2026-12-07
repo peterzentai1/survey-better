@@ -19,7 +19,7 @@ A szerző kérdésszerkesztős exportja (`kerdes-javitasok_0.5.2_2026-12-06`), s
 
 **Összevonhatóság:** a **M_BO_1** és az **M_SZ_1** ajánlata 0.5.3-tól más összeget tartalmaz, ezért a 0.5.1–0.5.2-es válaszokkal nem vonható össze.
 
-**Összevonhatóság a 0.5.2-vel:** az **F01** ajánlat tartalma változott (nincs visszalépési korlát), ezért nem vonható össze. Az **I03** és a **J03** jelentése kissé eltér: összevonás csak érzékenységvizsgálattal. Az I01–I07 elé új bevezető kártya került, és az N01 keretezése is változott: a sorrendhatás miatt a bankverziót kontrollváltozóként érdemes kezelni. A **T02** új opciója miatt a „vezérelt” és „nem” arányai nem összevethetők. A többi változás nyelvi.
+**Összevonhatóság a 0.5.2-vel:** az **F01** ajánlat tartalma változott (nincs visszalépési korlát), ezért nem vonható össze. Az **I03** és a **J03** jelentése kissé eltér: összevonás csak érzékenységvizsgálattal. Az I01–I07 elé új bevezető kártya került, és az N01 keretezése is változott: a sorrendhatás miatt a bankverziót kontrollváltozóként érdemes kezelni. A **T02** új opciója miatt a „vezérelt”, a „H tarifa” és a „nem” arányai sem összevethetők. Az **F02** nem vonható össze: az F01 válaszától függ, és a „12 hónapos kötöttség” opciója olyan feltételre utal, amelyet az F01 már nem ír le. Csak érzékenységvizsgálattal vonható össze az **F03** („mint eddig”: új viszonyítási pont), az **F05** (telefon helyett SMS) és a **B01** (egy eszköz időzítése helyett az eszközök időzítése és irányítása, „szervezet” keretezéssel). Ezek a korlátok a 0.5.1-es válaszokra is érvényesek. A többi változás nyelvi.
 
 ## v0.5.2 változások (2026-11-28)
 
