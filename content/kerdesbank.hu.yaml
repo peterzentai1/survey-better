@@ -317,7 +317,7 @@ cards:
   # ════════════════════════════════════════════════════════════════════════
   # 4. INDOKMAG: rögzített cselekvés, csak az indok változik (véletlen sorrend)
   # ════════════════════════════════════════════════════════════════════════
-  # 0.5.3: bevezető kártya a helyzetkártyák elé (a szerző jegyzete, szó szerint).
+  # 0.5.3: bevezető kártya a helyzetkártyák elé (a szerző jegyzete, a szerző által jóváhagyott nyelvi javítással).
   - id: I00
     block: indokok
     type: info
