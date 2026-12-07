@@ -79,7 +79,7 @@ cards:
     figure:
       src: /kepek/havi-atlagar-2015-2026.jpg
       alt: "Vonaldiagram: a havi átlagos nagykereskedelmi áramár Magyarországon 2015 és 2026 között, forint per kilowattóra. 2021-ig 10–25 Ft körül mozog, 2022 augusztusában 199 Ft-tal tetőzik, 2023 óta 25–65 Ft között ingadozik; 2026 szeptemberében 65 Ft."
-    paradataLabel: "Hozzájárulok, hogy a kitöltés technikai adatai (pl. a kérdésenként eltöltött válaszidő, koppintás, húzás vagy billentyű) is a szerverre kerüljenek. Ez segít a kérdőív technikai javításában; de nélküle is kitölthető."
+    paradataLabel: "Hozzájárulok, hogy a kitöltés technikai adatai (pl. a kérdésenként eltöltött válaszidő, koppintás, húzás vagy billentyű) is a szerverre kerüljenek. Ez segít a kérdőív technikai javításában, de nélküle is kitölthető."
     source: "Saját. 0.3.0: a végleges rövid tájékoztató (platform-terv/2026-11-24_adatkezelesi-tajekoztato.md, A rész), intézményi megnevezés nélkül: az adatkezelő Zentai Péter magánszemélyként (D1). A teljes tájékoztató: public/adatkezeles.html."
 
   # ════════════════════════════════════════════════════════════════════════
@@ -322,7 +322,7 @@ cards:
     block: indokok
     type: info
     title: "Elképzelt helyzetek"
-    text: "A következőkben az áramszolgáltató mobilos appján, TV-híradóban vagy weboldalon látható áramár információ alapján egy konkrét szituációkat vázolok fel, melyekben fogyasztóként döntést kell /lehet hoznia.:"
+    text: "A következőkben az áramszolgáltató mobilos appján, TV-híradóban vagy weboldalon látható áramár-információ alapján konkrét szituációkat vázolok fel, melyekben fogyasztóként döntést kell vagy lehet hoznia:"
     cta: "Tovább"
     source: "0.5.3: a szerző szerkesztői jegyzete (I01 elé). A cím és a gomb felirata szerkesztői kiegészítés, a szerző jóváhagyására vár."
 
@@ -423,7 +423,7 @@ cards:
     type: yesno
     lead: "Elképzelt ajánlat (a számok csak példák):"
     text: |
-      Ma értesítést kap (mobil appban, SMS-ben vagy emailben): holnap este 17 és 19 óra között, ha teheti, használjon kevesebb áramot, vagy tegye későbbre, amit tud. Önkéntes, nincs büntetés.
+      Ma értesítést kap (mobil appban, SMS-ben vagy e-mailben): holnap este 17 és 19 óra között, ha teheti, használjon kevesebb áramot, vagy tegye későbbre, amit tud. Önkéntes, nincs büntetés.
       Évente legfeljebb 10 ilyen nap lenne, és minden teljesített alkalom után 500 Ft jóváírást kap.
       Részt venne benne?
     yesLabel: "Részt vennék"
@@ -747,7 +747,7 @@ cards:
     type: yesno
     module: haztartasi_gepek
     priority: 1
-    text: "Elfogadná, hogy a mosógép, mosogatógép vagy szárító egy Ön által megadott időablakon belül akkor induljon el, amikor bőséges és olcsó az áram, ha a megadott időre kész van?"
+    text: "Elfogadná, hogy a mosógép, mosogatógép vagy szárító egy Ön által megadott időablakon belül akkor induljon el, amikor bőséges és olcsó az áram, úgy, hogy a megadott időre elkészüljön?"
     yesLabel: "Elfogadnám"
     noLabel: "Nem fogadnám el"
     source: "Forgatókönyv H05; eszközjegyzet: kontrollként, kis rugalmasság"
@@ -830,7 +830,7 @@ cards:
     effort: 2
     type: scale6
     showIf: { not: { owns: napelem } }
-    text: "Érdekelné egy, a résztvevők áramszámláját csökkentő közösségi napelempark vagy közös akkumulátor részesedés?"
+    text: "Érdekelné egy, a résztvevők áramszámláját csökkentő közösségi napelemparkban vagy közös akkumulátorban való részesedés?"
     scale:
       left: "Egyáltalán nem érdekelne"
       right: "Nagyon érdekelne"
@@ -893,7 +893,7 @@ cards:
     block: meltanyossag
     effort: 2
     type: scale6
-    text: "Fontos, hogy az ilyen programokhoz okostelefon nélkül, például SMS vagy levél értesítéssel is csatlakozni lehessen."
+    text: "Fontos, hogy az ilyen programokhoz okostelefon nélkül, például SMS- vagy levélértesítéssel is csatlakozni lehessen."
     scale: *egyetert
     source: "Dimenziótábla: méltányosság és hozzáférés (nem digitális csatorna)"
 
@@ -911,10 +911,17 @@ cards:
       - { value: onkormanyzat, label: "Az önkormányzatra",                  icon: haz }
       - { value: kozosseg,     label: "Egy helyi energiaközösségre vagy szövetkezetre", icon: kozosseg }
       - { value: gyarto,       label: "Az eszköz gyártójára",               icon: egyeb }
-      - { value: onkent_magam, label: "Magamra is: néha önként, kedvem szerint igazodnék", icon: ember }
       - { value: senki,        label: "Senkire, csak magam időzítenék",     icon: lakat }
     exclusive: [senki]
     source: "Aug. bizalmi blokk (szereplőnként); NLM Q3.3 kettős állításának szétbontása"
+
+  - id: B01B
+    block: bizalom
+    type: yesno
+    text: "És Ön maga néha önként, kedve szerint is igazodna?"
+    yesLabel: "Igen, igazodnék"
+    noLabel: "Nem"
+    source: "0.5.3: a B01 „Magamra is: néha önként, kedvem szerint igazodnék” opciója külön kérdésként (a szerző döntése). A kérdés és a gombok szövege szerkesztői megfogalmazás."
 
   - id: B02
     block: bizalom

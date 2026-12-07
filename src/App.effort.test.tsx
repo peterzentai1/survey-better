@@ -164,13 +164,13 @@ it("shows the first scenario lead in the question style, shrinks repeats and kee
 });
 
 describe("B01 exclusive section", () => {
-  it("separates the exclusive tile and clears the self-option together with the other answers", async () => {
+  it("separates the exclusive tile and clears the other answers when it is chosen", async () => {
     const { state } = simulatePath(content.bank, content.devices, { answers: { B01: SKIP } });
     const history = state.history.slice(0, state.history.indexOf("B01") + 1);
     const { user, sink } = renderApp({ content, sink: new MemSink({ ...state, history }) });
     await user.click(screen.getByRole("button", { name: "Folytatom" }));
     await expectCard(/^Milyen szervezetre bízná/);
-    const two = screen.getByRole("checkbox", { name: /^Magamra is/ });
+    const two = screen.getByRole("checkbox", { name: /^Az eszköz gyártójára/ });
     const none = screen.getByRole("checkbox", { name: /^Senkire/ });
     const actor = screen.getByRole("checkbox", { name: /^A helyi áramhálózat/ });
 
@@ -195,7 +195,7 @@ describe("B01 exclusive section", () => {
     expect(none).toHaveProperty("ariaChecked", "false");
     await user.click(actor);
     await user.click(next());
-    expect(sink.record?.items.B01.value).toEqual(["onkent_magam", "eloszto"]);
+    expect(sink.record?.items.B01.value).toEqual(["gyarto", "eloszto"]);
   });
 });
 
