@@ -52,7 +52,7 @@ const common = {
 const topic = z.strictObject({ id: text, label: text, statements: z.array(text).optional() });
 
 export const cardSchema = z.discriminatedUnion("type", [
-  z.strictObject({ ...common, type: z.literal("info"), title: text, text, cta: text, effortLabel: text.optional() }),
+  z.strictObject({ ...common, type: z.literal("info"), title: text, text, cta: text, effortLabel: text.optional(), effortNote: text.optional() }),
   z.strictObject({
     ...common,
     type: z.literal("consent"),

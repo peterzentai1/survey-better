@@ -56,6 +56,7 @@ cards:
     text: |
       Minden kérdés csak egyszer szerepel, és a kérdések az Ön háztartásához igazodnak.
     effortLabel: "Mennyi ideje van a kitöltésre?" # a hosszválasztó felirata az első info kártyán
+    effortNote: "Átgondolt válaszokat adok." # opcionális félkövér sor a hosszválasztó alatt
     cta: "Kezdjük"
 
   # ── consent: tájékoztatás + kötelező részvételi jelölő + opcionális paraadat-jelölő.
