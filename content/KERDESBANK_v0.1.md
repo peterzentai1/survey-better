@@ -2,6 +2,10 @@
 
 A `kerdesbank.hu.yaml` változásai. A tartalom licence CC BY 4.0 (`content/LICENSE`).
 
+## v0.5.4 változások (2026-12-07)
+
+- **N01** címe: „2026 augusztusában” → „2026 júniusában” (a szerző döntése): a visszafogást kérő felhívás már júniusban elhangzott (Telex, 2026-06-26). Kérdés és válaszskála nem változott, a 0.5.3-as válaszok összevonhatók.
+
 ## v0.5.3 változások (2026-12-06)
 
 A szerző kérdésszerkesztős exportja (`kerdes-javitasok_0.5.2_2026-12-06`), szó szerint beírva: 29 mező 22 különböző szövege (a közös `indok_lead` és `homerseklet` a horgonynál).
